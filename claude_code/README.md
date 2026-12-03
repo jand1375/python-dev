@@ -6,11 +6,14 @@ Each topic gets its own folder. Inside each folder:
 - `exercises.py` has small functions for you to finish. Look for `TODO`.
 - `test_exercises.py` checks your answers. You don't need to edit it.
 
-## Getting started (NixOS)
+## Getting started
+
+Use your existing `nix develop` Python shell. The only extra package the
+lessons need is `pytest` (add `ps.pytest` to your Python packages if it isn't
+there yet).
 
 ```sh
 cd claude_code
-nix develop          # enters a shell with python, pytest, pyright and ruff
 python 01_basics/lesson.py
 nvim 01_basics/exercises.py
 pytest 01_basics     # run the checks; red means "not done yet", green means done
@@ -18,10 +21,6 @@ pytest 01_basics     # run the checks; red means "not done yet", green means don
 
 Tip: run `pytest 01_basics -x` to stop at the first failing check, so you can
 work through the exercises one by one.
-
-For Neovim, `pyright` gives you completions and error hints, and `ruff` can
-format your code (`ruff format .`). If you use nvim-lspconfig, enable
-`pyright` and `ruff` and start Neovim from inside `nix develop`.
 
 ## The plan
 
